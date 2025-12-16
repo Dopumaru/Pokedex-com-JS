@@ -29,7 +29,7 @@ O projeto está **publicado online** utilizando o **GitHub Pages**, podendo ser 
 ##  O que aprendi com esse projeto
 
 * Consumir APIs REST usando `fetch`
-* Trabalhar com código assíncrono (`async/await`)
+* Trabalhar com código assíncrono usando fetch e Promises
 * Manipular o DOM dinamicamente
 * Publicar projetos estáticos usando GitHub Pages
 * Organizar melhor a estrutura de arquivos
